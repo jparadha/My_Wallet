@@ -1,0 +1,54 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/wallet_navy"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:gravity="center"
+        android:background="@drawable/bg_splash_logo"
+        android:text="₿"
+        android:textColor="@color/wallet_blue"
+        android:textSize="58sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="MY WALLET"
+        android:textColor="@color/wallet_white"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="TU BILLETERA DIGITAL"
+        android:textColor="#B9D2E8"
+        android:textSize="13sp"
+        android:letterSpacing="0.15" />
+
+    <View
+        android:layout_width="45dp"
+        android:layout_height="3dp"
+        android:layout_marginTop="35dp"
+        android:background="@color/wallet_turquoise" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="Finanzas digitales, simples y seguras."
+        android:textColor="#DCE8F2"
+        android:textSize="13sp" />
+
+</LinearLayout>

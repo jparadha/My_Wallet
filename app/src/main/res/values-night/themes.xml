@@ -1,0 +1,24 @@
+
+<resources>
+
+    <style name="Base.Theme.Javier_Parada_20261213"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#1769AA</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#20A39E</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:colorAccent">#1769AA</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#102A43</item>
+        <item name="android:navigationBarColor">#102A43</item>
+        <item name="android:windowBackground">#F5F7FA</item>
+
+    </style>
+
+    <style name="Theme.Javier_Parada_20261213"
+        parent="Base.Theme.Javier_Parada_20261213" />
+
+</resources>
