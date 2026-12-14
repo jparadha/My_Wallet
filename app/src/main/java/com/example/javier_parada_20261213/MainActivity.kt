@@ -28,15 +28,24 @@ class MainActivity : AppCompatActivity() {
 
         textWelcome.text = "Bienvenido: $username"
 
+        // Acceso a los indicadores Bitcoin
+        val bitcoinCard = findViewById<android.view.View>(
+            R.id.cardBitcoin
+        )
+
+        bitcoinCard.setOnClickListener {
+            val intent = Intent(this, BitcoinActivity::class.java)
+            startActivity(intent)
+        }
+
+        // Cerrar sesión
         buttonLogout.setOnClickListener {
 
-            // Eliminar los datos de la sesión.
             preferences.edit()
                 .remove(LoginActivity.KEY_USERNAME)
                 .putBoolean(LoginActivity.KEY_LOGGED_IN, false)
                 .apply()
 
-            // Regresar al login.
             val intent = Intent(this, LoginActivity::class.java)
             startActivity(intent)
             finish()
