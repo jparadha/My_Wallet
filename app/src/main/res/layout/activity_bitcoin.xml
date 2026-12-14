@@ -21,7 +21,16 @@
         android:text="Consulta el historial del valor de Bitcoin"
         android:textColor="@color/wallet_gray"
         android:textSize="14sp"
-        android:layout_marginBottom="20dp" />
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/textWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/wallet_navy"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
 
     <ProgressBar
         android:id="@+id/progressBitcoin"

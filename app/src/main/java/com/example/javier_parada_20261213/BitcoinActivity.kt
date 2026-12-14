@@ -17,6 +17,7 @@ class BitcoinActivity : AppCompatActivity() {
     private lateinit var textBitcoinStatus: TextView
     private lateinit var listBitcoin: ListView
     private lateinit var buttonBack: Button
+    private lateinit var textWelcome: TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -26,6 +27,20 @@ class BitcoinActivity : AppCompatActivity() {
         textBitcoinStatus = findViewById(R.id.textBitcoinStatus)
         listBitcoin = findViewById(R.id.listBitcoin)
         buttonBack = findViewById(R.id.buttonBack)
+        textWelcome = findViewById(R.id.textWelcome)
+
+        // Recuperar el nombre del usuario desde SharedPreferences
+        val preferences = getSharedPreferences(
+            LoginActivity.PREFS_NAME,
+            MODE_PRIVATE
+        )
+
+        val username = preferences.getString(
+            LoginActivity.KEY_USERNAME,
+            ""
+        ) ?: ""
+
+        textWelcome.text = "Bienvenido: $username"
 
         apiService = BitcoinApiService()
 
